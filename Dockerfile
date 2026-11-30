@@ -83,7 +83,7 @@ ARG BASEDPYRIGHT_VERSION=1.40.2
 # renovate: datasource=ruby-version depName=ruby versioning=ruby
 ARG RUBY_VERSION=4.0.10
 # renovate: datasource=github-releases depName=rust-lang/rust-analyzer versioning=loose
-ARG RUST_ANALYZER_VERSION=2026-11-23
+ARG RUST_ANALYZER_VERSION=2026-11-30
 # renovate: datasource=github-releases depName=rust-lang/rust
 ARG RUST_TOOLCHAIN_VERSION=1.100.1
 # renovate: datasource=github-releases depName=rust-lang/rustup
