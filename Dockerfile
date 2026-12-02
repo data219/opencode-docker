@@ -93,7 +93,7 @@ ARG SWIFT_VERSION=6.4.3
 # renovate: datasource=github-releases depName=hashicorp/terraform-ls
 ARG TERRAFORM_LS_VERSION=0.39.1
 # renovate: datasource=github-releases depName=hashicorp/terraform
-ARG TERRAFORM_VERSION=1.17.2
+ARG TERRAFORM_VERSION=1.17.3
 # renovate: datasource=npm depName=typescript-language-server
 ARG TYPESCRIPT_LANGUAGE_SERVER_VERSION=6.1.0
 # renovate: datasource=npm depName=typescript
