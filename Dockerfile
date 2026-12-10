@@ -38,7 +38,7 @@ ARG GH_VERSION=2.106.1
 # renovate: datasource=gitlab-tags depName=gitlab-org/cli versioning=semver
 ARG GLAB_VERSION=1.138.0
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-ARG GO_LINT_VERSION=2.15.0
+ARG GO_LINT_VERSION=2.16.0
 # renovate: datasource=golang-version depName=go
 ARG GO_VERSION=1.27.5
 # renovate: datasource=go depName=golang.org/x/tools/gopls
