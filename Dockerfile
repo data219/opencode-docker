@@ -65,7 +65,7 @@ ARG TASK_VERSION=3.55.0
 # renovate: datasource=node-version depName=node versioning=node
 ARG NODE_VERSION=24.24.0
 # renovate: datasource=github-tags depName=nvm-sh/nvm versioning=semver extractVersion=^v(?<version>\d+\.\d+\.\d+)$
-ARG NVM_VERSION=v0.41.0
+ARG NVM_VERSION=v0.42.0
 # renovate: datasource=npm depName=oh-my-opencode
 ARG OMO_VERSION=5.1.107
 # renovate: datasource=npm depName=@openchamber/web
