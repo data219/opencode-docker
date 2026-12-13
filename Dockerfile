@@ -57,7 +57,7 @@ ARG JAVA_VERSION=21.0.13+9
 # renovate: datasource=github-releases depName=kubernetes/kubernetes extractVersion=^v(?<version>\d+\.\d+\.\d+)$
 ARG KUBECTL_VERSION=1.37.4
 # renovate: datasource=github-releases depName=LuaLS/lua-language-server
-ARG LUA_LANGUAGE_SERVER_VERSION=3.19.2
+ARG LUA_LANGUAGE_SERVER_VERSION=3.19.4
 # renovate: datasource=github-releases depName=artempyanykh/marksman versioning=loose
 ARG MARKSMAN_VERSION=2026-02-08
 # renovate: datasource=github-releases depName=go-task/task
