@@ -59,7 +59,7 @@ ARG KUBECTL_VERSION=1.37.4
 # renovate: datasource=github-releases depName=LuaLS/lua-language-server
 ARG LUA_LANGUAGE_SERVER_VERSION=3.19.4
 # renovate: datasource=github-releases depName=artempyanykh/marksman versioning=loose
-ARG MARKSMAN_VERSION=2026-02-08
+ARG MARKSMAN_VERSION=2026-12-18
 # renovate: datasource=github-releases depName=go-task/task
 ARG TASK_VERSION=3.55.0
 # renovate: datasource=node-version depName=node versioning=node
