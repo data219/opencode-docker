@@ -97,7 +97,7 @@ ARG TERRAFORM_VERSION=1.17.3
 # renovate: datasource=npm depName=typescript-language-server
 ARG TYPESCRIPT_LANGUAGE_SERVER_VERSION=6.1.0
 # renovate: datasource=npm depName=typescript
-ARG TYPESCRIPT_VERSION=7.0.2
+ARG TYPESCRIPT_VERSION=7.1.2
 # renovate: datasource=npm depName=@vue/language-server
 ARG VUE_LANGUAGE_SERVER_VERSION=3.4.3
 # renovate: datasource=npm depName=yaml-language-server
