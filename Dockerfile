@@ -81,7 +81,7 @@ ARG PYRIGHT_VERSION=1.1.414
 # renovate: datasource=npm depName=basedpyright
 ARG BASEDPYRIGHT_VERSION=1.40.3
 # renovate: datasource=ruby-version depName=ruby versioning=ruby
-ARG RUBY_VERSION=4.0.10
+ARG RUBY_VERSION=4.1.0
 # renovate: datasource=github-releases depName=rust-lang/rust-analyzer versioning=loose
 ARG RUST_ANALYZER_VERSION=2026-12-21
 # renovate: datasource=github-releases depName=rust-lang/rust
